@@ -57,9 +57,9 @@ const Home = () => {
               <Link
                 to="/donate"
                 data-testid="donate-now-btn"
-                className="bg-success text-white px-8 py-4 rounded-full font-semibold hover:bg-green-600 transition-all duration-300 transform hover:scale-105 shadow-lg flex items-center justify-center space-x-2"
+                className="relative bg-gradient-to-r from-red-500 via-pink-500 to-red-600 text-white px-12 py-5 rounded-full font-bold text-lg hover:from-red-600 hover:to-pink-600 transition-all duration-300 transform hover:scale-110 shadow-2xl flex items-center justify-center space-x-3 animate-pulse"
               >
-                <FaHeart />
+                <FaHeart className="text-2xl animate-bounce" />
                 <span>Donate Now</span>
               </Link>
             </div>
