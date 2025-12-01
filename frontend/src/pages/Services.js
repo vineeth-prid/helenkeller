@@ -153,14 +153,14 @@ const Services = () => {
 
           <div className="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4">
             {[
-              'https://images.unsplash.com/photo-1567057419865-38d8cff1c2b9',
-              'https://images.unsplash.com/photo-1570793005299-c091be91bbad',
-              'https://images.unsplash.com/photo-1723433892471-62f113c8c9a0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxkaXNhYmlsaXR5JTIwc3VwcG9ydHxlbnwwfHx8fDE3NjQ1NjIzNzN8MA&ixlib=rb-4.1.0&q=85',
-              'https://images.unsplash.com/photo-1758691736722-cda1858056e0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2Nzd8MHwxfHNlYXJjaHwxfHx0cmFpbmluZyUyMGxlYXJuaW5nfGVufDB8fHx8MTc2NDU2MjM3N3ww&ixlib=rb-4.1.0&q=85',
-              'https://images.unsplash.com/photo-1713362758789-2530a5fa724a?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwyfHxkaXNhYmlsaXR5JTIwc3VwcG9ydHxlbnwwfHx8fDE3NjQ1NjIzNzN8MA&ixlib=rb-4.1.0&q=85',
-              'https://images.pexels.com/photos/2026764/pexels-photo-2026764.jpeg',
-              'https://images.unsplash.com/photo-1567057419865-38d8cff1c2b9',
-              'https://images.unsplash.com/photo-1570793005299-c091be91bbad',
+              'https://images.unsplash.com/photo-1756454487569-903cdde4b92a',
+              'https://images.unsplash.com/photo-1709290749293-c6152a187b14',
+              'https://images.unsplash.com/photo-1692269725836-fbd72e98883f',
+              'https://images.unsplash.com/photo-1692269725911-87697c558be1',
+              'https://images.unsplash.com/photo-1661633976031-805921c14d27',
+              'https://images.unsplash.com/photo-1699547283492-7a8b85165edd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxpbmRpYSUyMGRpc2FiaWxpdHl8ZW58MHx8fHwxNzY0NTY4MjMyfDA&ixlib=rb-4.1.0&q=85',
+              'https://images.unsplash.com/photo-1764006145420-df3006edf060?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1Nzl8MHwxfHNlYXJjaHwzfHx3aGVlbGNoYWlyJTIwc3VwcG9ydHxlbnwwfHx8fDE3NjQ1NjgyMzh8MA&ixlib=rb-4.1.0&q=85',
+              'https://images.pexels.com/photos/28357557/pexels-photo-28357557.jpeg',
             ].map((img, index) => (
               <div
                 key={index}
