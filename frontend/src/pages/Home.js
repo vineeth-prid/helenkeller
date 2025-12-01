@@ -137,7 +137,7 @@ const Home = () => {
       </section>
 
       {/* Call to Action */}
-      <section className="py-20 bg-white">
+      <section className="py-20 bg-gradient-to-br from-warm via-white to-warm">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
           <h2 className="text-3xl md:text-4xl font-bold text-gray-800 mb-6">
             Be Part of Our Journey
@@ -149,10 +149,10 @@ const Home = () => {
           <Link
             to="/donate"
             data-testid="cta-donate-btn"
-            className="inline-flex items-center space-x-2 bg-gradient-to-r from-primary to-secondary text-white px-10 py-4 rounded-full font-semibold hover:shadow-xl transition-all duration-300 transform hover:scale-105"
+            className="inline-flex items-center space-x-3 bg-gradient-to-r from-red-500 via-pink-500 to-red-600 text-white px-12 py-5 rounded-full font-bold text-lg hover:from-red-600 hover:to-pink-600 shadow-2xl transition-all duration-300 transform hover:scale-110 border-4 border-white"
           >
-            <FaHeart />
-            <span>Support Our Cause</span>
+            <FaHeart className="text-2xl" />
+            <span>Support Our Cause - Donate Today</span>
           </Link>
         </div>
       </section>
