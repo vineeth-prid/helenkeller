@@ -49,7 +49,7 @@ const Footer = () => {
               </li>
               <li className="flex items-center space-x-3 text-gray-400 text-sm">
                 <FaPhone className="text-primary flex-shrink-0" />
-                <span>+91 11 2345 6789</span>
+                <span>+91 94434 43513</span>
               </li>
               <li className="flex items-center space-x-3 text-gray-400 text-sm">
                 <FaEnvelope className="text-primary flex-shrink-0" />
