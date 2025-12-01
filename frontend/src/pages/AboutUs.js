@@ -85,7 +85,7 @@ const AboutUs = () => {
             </div>
             <div className="relative">
               <img
-                src="https://images.unsplash.com/photo-1723433892471-62f113c8c9a0?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NDk1NzZ8MHwxfHNlYXJjaHwxfHxkaXNhYmlsaXR5JTIwc3VwcG9ydHxlbnwwfHx8fDE3NjQ1NjIzNzN8MA&ixlib=rb-4.1.0&q=85"
+                src="https://images.unsplash.com/photo-1699547283492-7a8b85165edd?crop=entropy&cs=srgb&fm=jpg&ixid=M3w3NTY2NzB8MHwxfHNlYXJjaHwxfHxpbmRpYSUyMGRpc2FiaWxpdHl8ZW58MHx8fHwxNzY0NTY4MjMyfDA&ixlib=rb-4.1.0&q=85"
                 alt="Support services"
                 className="rounded-lg shadow-xl w-full h-[500px] object-cover"
               />
