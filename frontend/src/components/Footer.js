@@ -45,7 +45,7 @@ const Footer = () => {
             <ul className="space-y-3">
               <li className="flex items-start space-x-3 text-gray-400 text-sm">
                 <FaMapMarkerAlt className="text-primary mt-1 flex-shrink-0" />
-                <span>123 Inclusion Avenue, New Delhi, India 110001</span>
+                <span>Vizhiyagam, Viswanathapuram,<br />Madurai - 625014<br />Tamil Nadu</span>
               </li>
               <li className="flex items-center space-x-3 text-gray-400 text-sm">
                 <FaPhone className="text-primary flex-shrink-0" />
