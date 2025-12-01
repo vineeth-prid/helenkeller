@@ -1,5 +1,5 @@
 import React from 'react';
-import { FaEye, FaBullseye, FaAward, FaUsers } from 'react-icons/fa';
+import { FaEye, FaBullseye, FaAward } from 'react-icons/fa';
 
 const AboutUs = () => {
   const team = [
