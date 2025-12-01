@@ -29,7 +29,7 @@ const Home = () => {
         <div 
           className="absolute inset-0 bg-cover bg-center"
           style={{
-            backgroundImage: 'url(https://images.unsplash.com/photo-1567057419865-38d8cff1c2b9)',
+            backgroundImage: 'url(https://images.unsplash.com/photo-1756454487569-903cdde4b92a)',
             opacity: 0.3
           }}
         ></div>
